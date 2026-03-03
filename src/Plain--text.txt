@@ -1,0 +1,1401 @@
+<div data-layer="div" className="Div size- px-12 bg-slate-50 inline-flex flex-col justify-start items-center gap-10">
+  <div data-layer="container" className="Container w-[905px] max-w-[1280px] pt-6 pb-10 flex flex-col justify-start items-start gap-6">
+    <div data-layer="op" className="Op self-stretch bg-white rounded-lg shadow-[1px_1px_15px_0px_rgba(28,28,30,0.04)] flex flex-col justify-center items-center overflow-hidden">
+      <div data-layer="Stock Info" className="StockInfo self-stretch p-4 bg-white flex flex-col justify-start items-start gap-4">
+        <div data-layer="Stock Header" className="StockHeader self-stretch inline-flex justify-between items-start">
+          <div data-layer="Stock Info" className="StockInfo size- flex justify-start items-center gap-2">
+            <div data-layer="amzn" data-colour="color" className="Amzn size-6 relative bg-[#fe5300] rounded-full overflow-hidden">
+              <div data-layer="Vector" className="Vector w-4 h-[4.71px] left-[3.53px] top-[10.10px] absolute bg-white" />
+            </div>
+            <div data-layer="Stock Details" className="StockDetails size- flex justify-start items-baseline gap-2">
+              <div data-layer="Symbol Text" className="SymbolText justify-start text-black/90 text-base font-semibold font-['Inter'] leading-6 tracking-tight">AMZN</div>
+              <div data-layer="Symbol Text" className="SymbolText justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Amazon.com, Inc.</div>
+            </div>
+          </div>
+          <div data-layer="Price Info" className="PriceInfo size- flex justify-start items-center gap-2">
+            <div data-layer="price" className="Price h-6 flex justify-start items-center gap-2">
+              <div data-layer="price" className="Price size- flex justify-start items-center gap-1">
+                <div data-layer="Price" className="Price justify-start text-black/90 text-base font-semibold font-['Inter'] leading-6 tracking-tight">$208.56</div>
+              </div>
+              <div data-layer="change" className="Change size- flex justify-end items-center gap-2">
+                <div data-layer="<Chip>" data-color="Success" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- max-h-6 min-h-6 px-1 py-[3px] bg-[#c8e6c9] rounded-[100px] flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip text-right justify-start text-[#1b5e20] text-xs font-normal font-['Inter'] leading-4 tracking-tight">+1.60%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="opMarketView" className="Opmarketview self-stretch inline-flex flex-col justify-start items-start">
+          <div data-layer="AIscore" className="Aiscore size-lf-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="AI Volatility Header" className="AiVolatilityHeader self-stretch inline-flex justify-start items-center gap-1">
+              <div data-layer="AI Volatility Label" className="AiVolatilityLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">AI Volatility</div>
+              <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                  <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="String" className="String size- flex flex-col justify-center items-start gap-1">
+              <div data-layer="Top" className="Top size- inline-flex justify-center items-center gap-1">
+                <div data-layer="Vol" className="Vol justify-start text-black/90 text-base font-normal font-['Inter'] leading-6 tracking-tight">High</div>
+                <div data-layer="<Icon>" data-size="S (20px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="TrendingUpRounded" className="Trendinguprounded size-5 relative">
+                    <div data-layer="Vector" className="Vector w-4 h-2.5 left-[2.01px] top-[5px] absolute bg-[#007bff]" />
+                  </div>
+                </div>
+              </div>
+              <div data-layer="Bottom" className="Bottom size- inline-flex justify-center items-center gap-2">
+                <div data-layer="Score" className="Score size- flex justify-start items-baseline gap-0.5">
+                  <div data-layer="Score" className="Score justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">90</div>
+                  <div data-layer="Out of" className="OutOf justify-start text-black/40 text-xs font-normal font-['Inter'] leading-4 tracking-tight">/100</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-layer="AIreasoning" className="Aireasoning self-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="News Bias Header" className="NewsBiasHeader self-stretch inline-flex justify-start items-center gap-2">
+              <div data-layer="News Bias Details" className="NewsBiasDetails size- flex justify-start items-baseline gap-2">
+                <div data-layer="News Bias Label" className="NewsBiasLabel size- flex justify-start items-center gap-1">
+                  <div data-layer="News Bias Text" className="NewsBiasText justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">News Directional bias</div>
+                  <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                    <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                      <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                        <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="News Bias Description" className="NewsBiasDescription self-stretch flex flex-col justify-start items-start gap-1">
+              <div data-layer="Vol" className="Vol justify-start text-[#d32f2f] text-base font-normal font-['Inter'] leading-6 tracking-tight">Put</div>
+              <div data-layer="News Bias Content" className="NewsBiasContent self-stretch justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">Moody’s outlook cut and a sharp capex-driven sentiment hit, combined with moderately elevated implied volatility, favor downside or hedging via puts in the near term.</div>
+            </div>
+          </div>
+          <div data-layer="directionalSkew" className="Directionalskew size-lf-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="AI Score Header" className="AiScoreHeader self-stretch inline-flex justify-start items-center gap-1">
+              <div data-layer="AI Score Label" className="AiScoreLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">AI SCORE</div>
+              <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                  <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="AI Score Value" className="AiScoreValue self-stretch justify-start text-[#d32f2f] text-base font-normal font-['Inter'] leading-6 tracking-tight">6.5</div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="featured" data-var="Default" className="Featured self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2 bg-slate-50 border-t inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container flex-1 flex justify-between items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 12× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-linear-360 from-[#1dadff]/10 to-[#ff7043]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Rank Icon" className="RankIcon size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="cm/radarAuto" className="CmRadarauto size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-linear-360 from-[#1dadff] to-[#ff7043]" />
+                    </div>
+                  </div>
+                  <div data-layer="Rank Description" className="RankDescription justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">Fast Mover Calls</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="<Button>" data-color="Primary" data-end-icon="false" data-size="Small" data-start-icon="false" data-state="Enabled" data-variant="Text" className="Button size- px-[5px] py-1 rounded-sm inline-flex flex-col justify-center items-center overflow-hidden">
+              <div data-layer="Base" className="Base size- inline-flex justify-center items-center gap-2">
+                <div data-layer="Button" className="Button justify-start text-[#007bff] text-xs font-medium font-['Inter'] leading-5">See more</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Frame 2" className="Frame2 size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="90-100" className="PowerbarsColor size- flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#1b5e20]" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">98%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Frame 2" className="Frame2 size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="75-89" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">85%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Frame 2" className="Frame2 size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="50-74" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">67%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="Feature #2" className="Feature2 self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2.5 bg-slate-50 inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container w-[872.73px] flex justify-start items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 2× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-linear-360 from-[#1dadff]/10 to-[#ff7043]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Rank Icon" className="RankIcon size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="cm/radarAuto" className="CmRadarauto size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-linear-360 from-[#1dadff] to-[#ff7043]" />
+                    </div>
+                  </div>
+                  <div data-layer="Rank Description" className="RankDescription justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">Volatility Opportunities (High IV Rank)</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="75-89" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">85%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="50-74" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">67%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="Feature #2" className="Feature2 self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2 bg-slate-50 inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container flex-1 flex justify-between items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 7× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-[#3c3c3f]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Volatility Details" className="VolatilityDetails size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="RadarRounded" className="Radarrounded size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                    </div>
+                  </div>
+                  <div data-layer="Volatility Label" className="VolatilityLabel justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">Most Actively Traded</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="<Button>" data-color="Primary" data-end-icon="false" data-size="Small" data-start-icon="false" data-state="Enabled" data-variant="Text" className="Button size- px-[5px] py-1 rounded-sm inline-flex flex-col justify-center items-center overflow-hidden">
+              <div data-layer="Base" className="Base size- inline-flex justify-center items-center gap-2">
+                <div data-layer="Button" className="Button justify-start text-[#007bff] text-xs font-medium font-['Inter'] leading-5">See more</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="90-100" className="PowerbarsColor size- flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#1b5e20]" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">98%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="75-89" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">85%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="50-74" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">67%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="Feature #2" className="Feature2 self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2.5 bg-slate-50 inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container w-[872.73px] flex justify-start items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 1× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-[#3c3c3f]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Volatility Details" className="VolatilityDetails size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="RadarRounded" className="Radarrounded size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                    </div>
+                  </div>
+                  <div data-layer="Volatility Label" className="VolatilityLabel justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">0-DTE Edge</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">AMZN</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="90-100" className="PowerbarsColor size- flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#1b5e20]" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">98%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-layer="op" className="Op self-stretch bg-white rounded-lg shadow-[1px_1px_15px_0px_rgba(28,28,30,0.04)] flex flex-col justify-center items-center overflow-hidden">
+      <div data-layer="Stock Info" className="StockInfo self-stretch p-4 bg-white flex flex-col justify-start items-start gap-4">
+        <div data-layer="Stock Info Header" className="StockInfoHeader self-stretch inline-flex justify-between items-start">
+          <div data-layer="Stock Info" className="StockInfo size- flex justify-start items-center gap-2">
+            <div data-layer="brk.b" data-colour="color" className="BrkB size-6 relative bg-[#2b3191] rounded-full overflow-hidden">
+              <div data-layer="Vector" className="Vector w-3 h-1.5 left-[6px] top-[9px] absolute bg-white" />
+            </div>
+            <div data-layer="Stock Info Details" className="StockInfoDetails size- flex justify-start items-baseline gap-2">
+              <div data-layer="Symbol Text" className="SymbolText justify-start text-black/90 text-base font-semibold font-['Inter'] leading-6 tracking-tight">BRK.B</div>
+              <div data-layer="Symbol Text" className="SymbolText justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Berkshire Hathaway Inc.</div>
+            </div>
+          </div>
+          <div data-layer="Price Info" className="PriceInfo size- flex justify-start items-center gap-2">
+            <div data-layer="price" className="Price h-6 flex justify-start items-center gap-2">
+              <div data-layer="price" className="Price size- flex justify-start items-center gap-1">
+                <div data-layer="Price" className="Price justify-start text-black/90 text-base font-semibold font-['Inter'] leading-6 tracking-tight">$502.67</div>
+              </div>
+              <div data-layer="change" className="Change size- flex justify-end items-center gap-2">
+                <div data-layer="Price Change" className="PriceChange justify-start text-[#4caf50] text-base font-normal font-['Inter'] leading-6 tracking-tight">+8.68</div>
+                <div data-layer="<Chip>" data-color="Success" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- max-h-6 min-h-6 px-1 py-[3px] bg-[#c8e6c9] rounded-[100px] flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip text-right justify-start text-[#1b5e20] text-xs font-normal font-['Inter'] leading-4 tracking-tight">+6.76%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="opMarketView" className="Opmarketview self-stretch inline-flex flex-col justify-start items-start">
+          <div data-layer="AIscore" className="Aiscore size-lf-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="AI Volatility Header" className="AiVolatilityHeader self-stretch inline-flex justify-between items-center">
+              <div data-layer="AI Volatility Label" className="AiVolatilityLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">AI Volatility</div>
+              <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                  <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="String" className="String size- flex flex-col justify-center items-start gap-1">
+              <div data-layer="Top" className="Top size- inline-flex justify-center items-center gap-1">
+                <div data-layer="Vol" className="Vol justify-start text-black/90 text-base font-normal font-['Inter'] leading-6 tracking-tight">High</div>
+                <div data-layer="<Icon>" data-size="S (20px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="TrendingUpRounded" className="Trendinguprounded size-5 relative">
+                    <div data-layer="Vector" className="Vector w-4 h-2.5 left-[2.01px] top-[5px] absolute bg-[#007bff]" />
+                  </div>
+                </div>
+              </div>
+              <div data-layer="Bottom" className="Bottom size- inline-flex justify-center items-center gap-2">
+                <div data-layer="Score" className="Score size- flex justify-start items-baseline gap-0.5">
+                  <div data-layer="Score" className="Score justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">90</div>
+                  <div data-layer="Out of" className="OutOf justify-start text-black/40 text-xs font-normal font-['Inter'] leading-4 tracking-tight">/100</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-layer="AIreasoning" className="Aireasoning self-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="News Bias Header" className="NewsBiasHeader self-stretch inline-flex justify-start items-center gap-2">
+              <div data-layer="News Bias Container" className="NewsBiasContainer flex-1 flex justify-start items-baseline gap-2">
+                <div data-layer="News Bias Details" className="NewsBiasDetails flex-1 flex justify-between items-center">
+                  <div data-layer="News Bias Label" className="NewsBiasLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">News Directional bias</div>
+                  <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                    <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                      <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                        <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="News Bias Description" className="NewsBiasDescription self-stretch flex flex-col justify-start items-start gap-1">
+              <div data-layer="Vol" className="Vol justify-start text-[#d32f2f] text-base font-normal font-['Inter'] leading-6 tracking-tight">Put</div>
+              <div data-layer="News Bias Text" className="NewsBiasText self-stretch justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">Moody’s outlook cut and a sharp capex-driven sentiment hit, combined with moderately elevated implied volatility, favor downside or hedging via puts in the near term.</div>
+            </div>
+          </div>
+          <div data-layer="directionalSkew" className="Directionalskew size-lf-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="AI Score Header" className="AiScoreHeader self-stretch inline-flex justify-between items-center">
+              <div data-layer="AI Score Label" className="AiScoreLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">AI SCORE</div>
+              <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                  <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="AI Score Value" className="AiScoreValue self-stretch justify-start text-[#d32f2f] text-base font-normal font-['Inter'] leading-6 tracking-tight">6.5</div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="Feature #2" className="Feature2 self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2.5 bg-slate-50 inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container w-[872.73px] flex justify-start items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 1× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-[#3c3c3f]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Volatility Details" className="VolatilityDetails size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="RadarRounded" className="Radarrounded size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                    </div>
+                  </div>
+                  <div data-layer="Volatility Label" className="VolatilityLabel justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">0-DTE Edge</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/0-DTE Edge" className="Row0DteEdge self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">BRK.B</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 size-lf-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="90-100" className="PowerbarsColor size- flex justify-end items-center gap-0.5">
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#1b5e20]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#1b5e20]" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">98%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="Feature #2" className="Feature2 self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2.5 bg-slate-50 inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container w-[872.73px] flex justify-start items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 2× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-linear-360 from-[#1dadff]/10 to-[#ff7043]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Rank Icon" className="RankIcon size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="cm/radarAuto" className="CmRadarauto size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-linear-360 from-[#1dadff] to-[#ff7043]" />
+                    </div>
+                  </div>
+                  <div data-layer="Rank Description" className="RankDescription justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">Volatility Opportunities (High IV Rank)</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/40 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">BRK.B</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="75-89" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#4caf50]" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">85%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Info" className="ContractInfo size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">BRK.B</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="50-74" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">67%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-layer="op" className="Op self-stretch bg-white rounded-lg shadow-[1px_1px_15px_0px_rgba(28,28,30,0.04)] flex flex-col justify-center items-center overflow-hidden">
+      <div data-layer="Stock Info" className="StockInfo self-stretch p-4 bg-white flex flex-col justify-start items-start gap-4">
+        <div data-layer="Stock Info Container" className="StockInfoContainer self-stretch inline-flex justify-between items-start">
+          <div data-layer="Stock Info" className="StockInfo size- flex justify-start items-center gap-2">
+            <div data-layer="msft" data-colour="color" className="Msft size-6 relative bg-[#faf9f6] rounded-full overflow-hidden">
+              <div data-layer="Vector" className="Vector size-1.5 left-[6px] top-[6px] absolute bg-[#f25022]" />
+              <div data-layer="Vector" className="Vector size-1.5 left-[6px] top-[12.32px] absolute bg-[#00a4ef]" />
+              <div data-layer="Vector" className="Vector size-1.5 left-[12.32px] top-[6px] absolute bg-[#7fba00]" />
+              <div data-layer="Vector" className="Vector size-1.5 left-[12.32px] top-[12.32px] absolute bg-[#ffb900]" />
+            </div>
+            <div data-layer="Stock Info Text" className="StockInfoText size- flex justify-start items-baseline gap-2">
+              <div data-layer="Symbol Text" className="SymbolText justify-start text-black/90 text-base font-semibold font-['Inter'] leading-6 tracking-tight">MSFT</div>
+              <div data-layer="Symbol Text" className="SymbolText justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Microsoft Corporation</div>
+            </div>
+          </div>
+          <div data-layer="Price Container" className="PriceContainer size- flex justify-start items-center gap-2">
+            <div data-layer="price" className="Price h-6 flex justify-start items-center gap-2">
+              <div data-layer="price" className="Price size- flex justify-start items-center gap-1">
+                <div data-layer="Price" className="Price justify-start text-black/90 text-base font-semibold font-['Inter'] leading-6 tracking-tight">$401.72</div>
+              </div>
+              <div data-layer="change" className="Change size- flex justify-end items-center gap-2">
+                <div data-layer="Change" className="Change justify-start text-[#4caf50] text-base font-normal font-['Inter'] leading-6 tracking-tight">+1.08</div>
+                <div data-layer="<Chip>" data-color="Success" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- max-h-6 min-h-6 px-1 py-[3px] bg-[#c8e6c9] rounded-[100px] flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip text-right justify-start text-[#1b5e20] text-xs font-normal font-['Inter'] leading-4 tracking-tight">+0.27%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="opMarketView" className="Opmarketview self-stretch inline-flex flex-col justify-start items-start">
+          <div data-layer="AIscore" className="Aiscore size-lf-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="AI Volatility Container" className="AiVolatilityContainer self-stretch inline-flex justify-between items-center">
+              <div data-layer="AI Volatility Label" className="AiVolatilityLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">AI Volatility</div>
+              <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                  <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="String" className="String size- flex flex-col justify-center items-start gap-1">
+              <div data-layer="Top" className="Top size- inline-flex justify-center items-center gap-1">
+                <div data-layer="Vol" className="Vol justify-start text-black/90 text-base font-normal font-['Inter'] leading-6 tracking-tight">High</div>
+                <div data-layer="<Icon>" data-size="S (20px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="TrendingUpRounded" className="Trendinguprounded size-5 relative">
+                    <div data-layer="Vector" className="Vector w-4 h-2.5 left-[2.01px] top-[5px] absolute bg-[#007bff]" />
+                  </div>
+                </div>
+              </div>
+              <div data-layer="Bottom" className="Bottom size- inline-flex justify-center items-center gap-2">
+                <div data-layer="Score" className="Score size- flex justify-start items-baseline gap-0.5">
+                  <div data-layer="Score" className="Score justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">90</div>
+                  <div data-layer="Out of" className="OutOf justify-start text-black/40 text-xs font-normal font-['Inter'] leading-4 tracking-tight">/100</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-layer="AIreasoning" className="Aireasoning self-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="News Directional Bias Container" className="NewsDirectionalBiasContainer self-stretch inline-flex justify-start items-center gap-2">
+              <div data-layer="News Directional Bias Inner Container" className="NewsDirectionalBiasInnerContainer flex-1 flex justify-start items-baseline gap-2">
+                <div data-layer="News Directional Bias Text Container" className="NewsDirectionalBiasTextContainer flex-1 flex justify-between items-center">
+                  <div data-layer="News Directional Bias Label" className="NewsDirectionalBiasLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">News Directional bias</div>
+                  <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                    <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                      <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                        <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="News Directional Bias Description Container" className="NewsDirectionalBiasDescriptionContainer self-stretch flex flex-col justify-start items-start gap-1">
+              <div data-layer="Vol" className="Vol justify-start text-[#2e7d32] text-base font-normal font-['Inter'] leading-6 tracking-tight">Call</div>
+              <div data-layer="News Directional Bias Description" className="NewsDirectionalBiasDescription self-stretch justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">Moody’s outlook cut and a sharp capex-driven sentiment hit, combined with moderately elevated implied volatility, favor downside or hedging via puts in the near term.</div>
+            </div>
+          </div>
+          <div data-layer="directionalSkew" className="Directionalskew size-lf-stretch px-4 pt-3 pb-4 bg-slate-50 rounded-lg inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="AI Score Container" className="AiScoreContainer self-stretch inline-flex justify-between items-center">
+              <div data-layer="AI Score Label" className="AiScoreLabel justify-start text-black/60 text-xs font-normal font-['Inter'] uppercase leading-8 tracking-wide">AI SCORE</div>
+              <div data-layer="<IconButton>" data-color="Default" data-size="Small" data-state="Enabled" className="Iconbutton size- p-[5px] rounded-[100px] inline-flex flex-col justify-center items-center overflow-hidden">
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- inline-flex justify-center items-center">
+                  <div data-layer="HelpOutlineRounded" className="Helpoutlinerounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="AI Score Value" className="AiScoreValue self-stretch justify-start text-[#d32f2f] text-base font-normal font-['Inter'] leading-6 tracking-tight">6.5</div>
+          </div>
+        </div>
+      </div>
+      <div data-layer="Feature #2" className="Feature2 self-stretch flex flex-col justify-start items-start">
+        <div data-layer="Header" className="Header self-stretch px-4 py-2 bg-slate-50 inline-flex justify-start items-start">
+          <div data-layer="Container" className="Container flex-1 flex justify-between items-center">
+            <div data-layer="Left" className="Left size- flex justify-start items-center gap-2">
+              <div data-layer="Featured x in" className="FeaturedXIn justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Featured 5× in</div>
+              <div data-layer="Category Details" className="CategoryDetails size- px-2 py-1 bg-[#3c3c3f]/10 rounded-full flex justify-center items-center gap-1">
+                <div data-layer="Volatility Details" className="VolatilityDetails size- flex justify-start items-center gap-1">
+                  <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                    <div data-layer="RadarRounded" className="Radarrounded size-4 relative overflow-hidden">
+                      <div data-layer="Vector" className="Vector size-3.5 left-[1.33px] top-[1.33px] absolute bg-black/60" />
+                    </div>
+                  </div>
+                  <div data-layer="Volatility Label" className="VolatilityLabel justify-start text-black/90 text-xs font-normal font-['Inter'] leading-4 tracking-tight">Most Actively Traded</div>
+                </div>
+                <div data-layer="<Icon>" data-size="XS (16px)" data-type="SVG Icon" className="Icon size- flex justify-center items-center">
+                  <div data-layer="ArrowRightAltRounded" className="Arrowrightaltrounded size-4 relative overflow-hidden">
+                    <div data-layer="Vector" className="Vector w-2.5 h-1 left-[2.67px] top-[5.80px] absolute bg-black/60" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-layer="<Button>" data-color="Primary" data-end-icon="false" data-size="Small" data-start-icon="false" data-state="Enabled" data-variant="Text" className="Button size- px-[5px] py-1 rounded-sm inline-flex flex-col justify-center items-center overflow-hidden">
+              <div data-layer="Base" className="Base size- inline-flex justify-center items-center gap-2">
+                <div data-layer="Button" className="Button justify-start text-[#007bff] text-xs font-medium font-['Inter'] leading-5">See more</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowHeader" className="Rowheader self-stretch h-9 px-3 border-b border-black/10 inline-flex flex-col justify-start items-start">
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/60 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">% Returns</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/60 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Vol/OI</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/60 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">Power</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[174px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #6" className="Cell6 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-end items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/60 text-xs font-normal font-['Inter'] underline leading-5 tracking-wide">IV Rank</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[115px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+          <div data-layer="Cell #5" className="Cell5 size-lf-stretch px-1.5 relative bg-black/0 inline-flex justify-start items-center">
+            <div data-layer="Container" className="Container size- flex justify-start items-center">
+              <div data-layer="Header" className="Header justify-start text-black/60 text-xs font-normal font-['Inter'] leading-5 tracking-wide">Contract</div>
+            </div>
+            <div data-layer="Separator Container" className="SeparatorContainer w-0.5 h-3.5 left-[350px] top-[11px] absolute">
+              <div data-layer="Separator" className="Separator w-0.5 h-3.5 left-0 top-0 absolute" />
+            </div>
+          </div>
+        </div>
+        <div data-layer="rowGroup" className="Rowgroup self-stretch flex flex-col justify-start items-start">
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Container" className="ContractContainer size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">MSFT</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="50-74" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#ffb74d]" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">67%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Container" className="ContractContainer size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">MSFT</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="0-24" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#d32f2f]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">8%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+          <div data-layer="row/Most Active Underlying" className="RowMostActiveUnderlying self-stretch px-3 bg-white inline-flex flex-col justify-start items-start overflow-hidden">
+            <div data-layer="Cell #2" className="Cell2 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-start items-center gap-2 overflow-hidden">
+              <div data-layer="Contract Container" className="ContractContainer size- min-w-16 inline-flex flex-col justify-center items-start gap-2">
+                <div data-layer="<Chip>" data-color="Primary" data-delete?="false" data-size="Small" data-state="Enabled" data-thumbnail?="false" data-variant="Filled Light" className="Chip size- px-1 py-px bg-[#bbe2ff]/20 rounded-[100px] inline-flex justify-start items-center overflow-hidden">
+                  <div data-layer="Typography" className="Typography size- px-[5px] inline-flex flex-col justify-start items-start">
+                    <div data-layer="Chip" className="Chip justify-start text-[#1269ec] text-xs font-normal font-['Inter'] leading-4 tracking-tight">MSFT</div>
+                  </div>
+                </div>
+              </div>
+              <div data-layer="body2" className="Body2 justify-start text-black/60 text-sm font-normal font-['Inter'] leading-5 tracking-tight">$150 Call Feb 24 &apos;26</div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">80%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="String" data-gutter-bottom="False" data-variant="body2-nums" className="String size- inline-flex flex-col justify-start items-start">
+                <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">5.21</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="powerBars/COLOR" data-var="25-49" className="PowerbarsColor h-5 flex justify-end items-center gap-0.5">
+                <div data-layer="Spacing | Horizontal" data-spacing="1" data-visibility="False" className="SpacingHorizontal h-1 inline-flex flex-col justify-start items-start">
+                  <div data-layer="Frame" className="Frame w-2 flex-1 relative">
+                    <div data-layer="spacer" className="Spacer w-2 h-1 left-0 top-0 absolute" />
+                  </div>
+                </div>
+                <div data-layer="Progress Bars" className="ProgressBars size- flex justify-start items-start gap-px">
+                  <div data-layer="Bar-01" className="Bar01 size-2 relative bg-[#ef6c00]" />
+                  <div data-layer="Bar-02" className="Bar02 size-2 relative bg-[#ef6c00]" />
+                  <div data-layer="Bar-03" className="Bar03 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-04" className="Bar04 size-2 relative bg-[#3c3c3f]/10" />
+                  <div data-layer="Bar-05" className="Bar05 size-2 relative bg-[#3c3c3f]/10" />
+                </div>
+                <div data-layer="Secondary" className="Secondary w-10 text-right justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">26%</div>
+              </div>
+            </div>
+            <div data-layer="Cell #4" className="Cell4 self-stretch px-1.5 py-3 bg-black/0 inline-flex justify-end items-center overflow-hidden">
+              <div data-layer="body2" className="Body2 justify-start text-black/90 text-sm font-normal font-['Inter'] leading-5 tracking-tight">82%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
